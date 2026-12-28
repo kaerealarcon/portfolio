@@ -7,40 +7,29 @@
 <meta name="description" content="Senior Product Designer especializado em Design Systems e IA. Portfólio em construção.">
 <style>
   * { margin:0; padding:0; box-sizing:border-box; }
-  body { font-family: system-ui, -apple-system, "Segoe UI", sans-serif; background:#0b1512; color:#e8f0ec;
+  body { font-family: system-ui, -apple-system, "Segoe UI", sans-serif; background:#ffffff; color:#161616;
          min-height:100vh; display:flex; align-items:center; justify-content:center; padding:24px; }
   main { max-width:560px; text-align:center; }
   .tag { display:inline-block; font-size:12px; letter-spacing:.18em; text-transform:uppercase;
-         color:#7fd8a4; border:1px solid #2c4a3a; border-radius:999px; padding:6px 14px; margin-bottom:28px; }
-  h1 { font-size:clamp(32px,6vw,48px); line-height:1.1; margin-bottom:12px; }
-  h1 span { color:#7fd8a4; }
-  p { color:#a9bcb2; font-size:17px; line-height:1.6; margin-bottom:8px; }
-  .metrics { margin:28px 0; font-size:14px; color:#cfe3d8; }
-  .metrics b { color:#7fd8a4; }
-  .links { display:flex; gap:12px; justify-content:center; flex-wrap:wrap; margin-top:8px; }
-  a.btn { color:#0b1512; background:#7fd8a4; text-decoration:none; font-weight:600;
-          padding:12px 22px; border-radius:10px; }
-  a.ghost { color:#e8f0ec; background:transparent; border:1px solid #2c4a3a; }
-  svg { width:180px; height:auto; margin:0 auto 8px; display:block; }
-  footer { margin-top:36px; font-size:13px; color:#5f7267; }
+         color:#c8102e; border:1px solid #f0c4cc; border-radius:999px; padding:6px 14px; margin-bottom:28px; }
+  h1 { font-size:clamp(32px,6vw,48px); line-height:1.1; margin-bottom:12px; letter-spacing:-.02em; }
+  h1 span { color:#c8102e; }
+  p { color:#555; font-size:17px; line-height:1.6; }
+  .metrics { margin:28px 0; font-size:14px; color:#333; line-height:1.9; }
+  .metrics b { color:#c8102e; }
+  .links { display:flex; gap:14px; justify-content:center; align-items:center; margin-top:8px; }
+  a.icon { display:inline-flex; align-items:center; justify-content:center; width:48px; height:48px;
+           border:1px solid #e5e5e5; border-radius:12px; color:#161616; transition:.15s; }
+  a.icon:hover { border-color:#c8102e; color:#c8102e; }
+  a.icon svg { width:22px; height:22px; fill:currentColor; }
+  button.email { font:inherit; font-size:15px; font-weight:600; cursor:pointer; background:#c8102e; color:#fff;
+                 border:none; padding:13px 22px; border-radius:12px; transition:.15s; }
+  button.email:hover { background:#a50d26; }
+  .copied { font-size:13px; color:#c8102e; margin-top:12px; min-height:18px; }
 </style>
 </head>
 <body>
 <main>
-  <!-- Dante, o carrão chibi, segurando a obra -->
-  <svg viewBox="0 0 220 140" role="img" aria-label="Dante, um carro chibi verde com capacete de obra">
-    <rect x="30" y="78" width="160" height="34" rx="16" fill="#1f9d5c"/>
-    <path d="M55 80 Q70 44 110 44 Q150 44 165 80 Z" fill="#27b96e"/>
-    <path d="M68 78 Q78 54 104 52 L104 78 Z" fill="#bfe9d2"/>
-    <path d="M112 52 Q140 54 152 78 L112 78 Z" fill="#bfe9d2"/>
-    <circle cx="66" cy="114" r="16" fill="#12241b"/><circle cx="66" cy="114" r="7" fill="#7fd8a4"/>
-    <circle cx="154" cy="114" r="16" fill="#12241b"/><circle cx="154" cy="114" r="7" fill="#7fd8a4"/>
-    <circle cx="88" cy="66" r="4" fill="#12241b"/><circle cx="132" cy="66" r="4" fill="#12241b"/>
-    <path d="M100 74 Q110 80 120 74" stroke="#12241b" stroke-width="3" fill="none" stroke-linecap="round"/>
-    <path d="M78 46 Q110 22 142 46 L146 46 Q146 38 138 36 Q110 26 82 36 Q74 38 74 46 Z" fill="#f5c542"/>
-    <rect x="70" y="44" width="80" height="7" rx="3.5" fill="#e0aa1e"/>
-    <rect x="176" y="92" width="26" height="8" rx="2" fill="#f5c542" transform="rotate(-18 189 96)"/>
-  </svg>
   <div class="tag">Em construção</div>
   <h1>Kaere Alarcon<br><span>Senior Product Designer</span></h1>
   <p>Design Systems &amp; IA acelerando entrega em produto complexo.<br>
@@ -48,10 +37,28 @@
   <div class="metrics"><b>+70%</b> velocidade de entrega · <b>50+</b> componentes no DS do Bradesco ·
     <b>3→30</b> telas em 2 meses na Embraer · DS de <b>200+</b> componentes</div>
   <div class="links">
-    <a class="btn" href="https://www.linkedin.com/in/kaerealarcon">LinkedIn</a>
-    <a class="btn ghost" href="mailto:kaere.contato@gmail.com">kaere.contato@gmail.com</a>
+    <a class="icon" href="https://www.linkedin.com/in/kaerealarcon" aria-label="LinkedIn" target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.47-.9 1.63-1.85 3.36-1.85 3.6 0 4.27 2.37 4.27 5.45v6.29zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.56V9h3.56v11.45z"/></svg>
+    </a>
+    <a class="icon" href="https://x.com/kaere_xyz" aria-label="X" target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24"><path d="M18.24 2.25h3.31l-7.23 8.26 8.5 11.24h-6.66l-5.21-6.82-5.97 6.82H1.67l7.73-8.84L1.25 2.25h6.83l4.71 6.23 5.45-6.23zm-1.16 17.52h1.83L7.08 4.13H5.12l11.96 15.64z"/></svg>
+    </a>
+    <button class="email" id="copyEmail" type="button">kaere.contato@gmail.com</button>
   </div>
-  <footer>São José do Rio Preto/SP · trabalho remoto · America/Sao_Paulo</footer>
+  <div class="copied" id="copied" aria-live="polite"></div>
 </main>
+<script>
+  document.getElementById('copyEmail').addEventListener('click', async () => {
+    const email = 'kaere.contato@gmail.com';
+    try { await navigator.clipboard.writeText(email); }
+    catch (e) {
+      const ta = document.createElement('textarea');
+      ta.value = email; document.body.appendChild(ta); ta.select();
+      document.execCommand('copy'); ta.remove();
+    }
+    document.getElementById('copied').textContent = 'E-mail copiado ✓';
+    setTimeout(() => document.getElementById('copied').textContent = '', 2500);
+  });
+</script>
 </body>
 </html>
